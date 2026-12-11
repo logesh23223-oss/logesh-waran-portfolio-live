@@ -164,4 +164,33 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Campus Expense Tracker dashboard running on a minimalist laptop',
     githubUrl: 'https://github.com/logesh23223-oss/campus_expense_tracker_ai_studio',
   },
+  {
+    id: 'quizforge-question-generator',
+    kicker: 'Applied AI · EdTech Web App',
+    title: 'QuizForge — Practice Question Generator',
+    role: 'Full-Stack Developer',
+    description:
+      'Zero-dependency active-recall web application that converts study notes, topic prompts, or uploaded PDF, DOCX, and TXT files (up to 10 MB) into customizable practice quizzes with instant grading, step-by-step explanations, weak-topic analytics, and PDF, CSV, or Anki exports.',
+    architectureNote:
+      'Built with Semantic HTML5, Modern CSS3, and ES Module Vanilla JS backed by zero-dependency Node.js and Vercel serverless routes (/api/generate, /api/extract-text, /api/flags, /api/llm-status). Integrates Google Gemini REST API & OpenAI-compatible structured JSON generation with an offline fallback parser, local scrypt/HMAC auth, and optional Supabase Auth (Google OAuth) & PostgreSQL RLS.',
+    highlights: [
+      'PDF, DOCX & TXT document parsing (up to 10 MB) with IP rate limiting',
+      '5–50 customizable questions across 4 types with Gemini AI + offline fallback',
+      'Interactive Practice Mode, Answer Key view, weak-topic analytics & Retry Incorrect',
+      'One-click PDF worksheet, Print, CSV & Anki TSV export + Supabase RLS sync',
+    ],
+    techStack: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'Node.js',
+      'Gemini API',
+      'Supabase',
+      'PostgreSQL',
+      'Vercel',
+    ],
+    imageUrl: '/src/assets/images/project_quizforge.jpg',
+    imageAlt: 'QuizForge Practice Question Generator interface showing quiz creation and interactive practice mode',
+    githubUrl: 'https://github.com/logesh23223-oss/question-generator',
+  },
 ];
